@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\razor\\WebApplication9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC317FA0-FA46-4EA1-B477-E0148D687CAA}|WebApplication9.csproj|c:\\razor\\webapplication9\\models\\computergame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC317FA0-FA46-4EA1-B477-E0148D687CAA}|WebApplication9.csproj|solutionrelative:models\\computergame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC317FA0-FA46-4EA1-B477-E0148D687CAA}|WebApplication9.csproj|c:\\razor\\webapplication9\\controllers\\computergamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC317FA0-FA46-4EA1-B477-E0148D687CAA}|WebApplication9.csproj|solutionrelative:controllers\\computergamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC317FA0-FA46-4EA1-B477-E0148D687CAA}|WebApplication9.csproj|c:\\razor\\webapplication9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC317FA0-FA46-4EA1-B477-E0148D687CAA}|WebApplication9.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\razor\\WebApplication9\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\razor\\WebApplication9\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T08:52:53.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ComputerGamesController.cs",
+              "DocumentMoniker": "C:\\razor\\WebApplication9\\Controllers\\ComputerGamesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ComputerGamesController.cs",
+              "ToolTip": "C:\\razor\\WebApplication9\\Controllers\\ComputerGamesController.cs",
+              "RelativeToolTip": "Controllers\\ComputerGamesController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T08:52:40.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ComputerGame.cs",
+              "DocumentMoniker": "C:\\razor\\WebApplication9\\Models\\ComputerGame.cs",
+              "RelativeDocumentMoniker": "Models\\ComputerGame.cs",
+              "ToolTip": "C:\\razor\\WebApplication9\\Models\\ComputerGame.cs",
+              "RelativeToolTip": "Models\\ComputerGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T08:52:26.948Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
